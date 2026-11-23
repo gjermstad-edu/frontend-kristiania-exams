@@ -58,3 +58,9 @@ _Her er kun noen av fagene lastet opp siden jeg bare hadde BU5300, PG3401, PG420
 ### 6. semester
 - [PJ6100 Undersøkelsesmetoder](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PJ6100%20Undersøkelsesmetoder)
 - [BAO304 Bacheloroppgave](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/BAO304%20Bacheloroppgave)
+
+## Andre fag
+- [ASN1104 Å starte ny virksomhet](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/ASN1104%20Å%20starte%20ny%20virksomhet)
+- [PG3302 Software design](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG3302%20Software%20design)
+- [PGR215 Data Collection and Analysis](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR215%20Data%20Collection%20and%20Analysis)
+- [PGR216 AI and Cybersecurity Applications](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR216%20AI%20and%20Cybersecurity%20Applications)
