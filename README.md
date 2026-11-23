@@ -15,10 +15,10 @@ _Fra høsten 2026 blir bachelor i frontend- og mobilutvikling slått sammen med 
 
 ### 1. semester
 - [DB1102 Databaser](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/DB1102%20Databaser)
-- [PGR102 Intro til programmering](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR102%20Intro%20til%20programmering)
-  - [Tidligere arbeidskrav i PGR102](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR102%20Intro%20til%20programmering/arbeidskrav_PGR102)
+- [PGR102 Introduksjon til programmering](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR102%20Introduksjon%20til%20programmering)
+  - [Tidligere arbeidskrav i PGR102](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR102%20Introduksjon%20til%20programmering/arbeidskrav_PGR102)
 - [PRO105 Kreativt webprosjekt](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PRO105%20Kreativt%20webprosjekt)
-- [TK1104 Digital teknologi](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/TK1104%20Digital%20Teknologi)
+- [TK1104 Digital teknologi](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/TK1104%20Digital%20teknologi)
   - _OBS! Fra høsten 2024 gikk TK1104 over fra å være 6t hjemmeeksamen til 3t skoleeksamen, og da er ikke spørsmålene fra eksamen tilgjengelig lenger i etterkant_
 
 ### 2. semester
@@ -36,13 +36,13 @@ _Fra høsten 2026 blir bachelor i frontend- og mobilutvikling slått sammen med 
 
 ### 4. semester (_valgfag_)
 _Her er kun noen av fagene lastet opp siden jeg bare hadde BU5300, PG3401, PG4200 og PGR107 selv_
-- [BU5300 IT-prosjektledelse](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/BU5300%20IT-prosjektledelse)
+- [BU5300 IT prosjektledelse](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/BU5300%20IT%20prosjektledelse)
 - [PG3401 Programmering i C for Linux](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG3401%20Programmering%20i%20C%20for%20Linux)
-- [PG4200 Algorithms and Data Structures](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG4200%20Algoritmer%20og%20datastrukturer)
-- [PGR107 Python Programming](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR107%20Python-programmering)
-- [DS4800 Innovasjon og Prototyping](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/DS4800%20Innovasjon%20og%20Prototyping)
-- [KWS2100 Kartbaserte Websystemer](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/KWS2100%20Kartbaserte%20Websystemer)
-- [PG2202 Unity Utvikling](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG2202%20Unity%20Utvikling)
+- [PG4200 Algorithms and Data Structures](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG4200%20Algorithms%20and%20Data%20Structures)
+- [PGR107 Python Programming](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR107%20Python%20Programming)
+- [DS4800 Innovasjon og prototyping](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/DS4800%20Innovasjon%20og%20prototyping)
+- [KWS2100 Kartbaserte websystemer](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/KWS2100%20Kartbaserte%20websystemer)
+- [PG2202 Unity utvikling](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG2202%20Unity%20utvikling)
 - [PGR213 Programming and Quantum Computing](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR213%20Programming%20and%20Quantum%20Computing)
   - _Dette var et nytt fag våren 2025_
 
@@ -57,10 +57,36 @@ _Her er kun noen av fagene lastet opp siden jeg bare hadde BU5300, PG3401, PG420
 
 ### 6. semester
 - [PJ6100 Undersøkelsesmetoder](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PJ6100%20Undersøkelsesmetoder)
-- [BAO304 Bacheloroppgave](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/BAO304%20Bacheloroppgave)
+- [BAO304 Bachelorprosjekt](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/BAO304%20Bachelorprosjekt)
 
 ## Andre fag
-- [ASN1104 Å starte ny virksomhet](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/ASN1104%20Å%20starte%20ny%20virksomhet)
-- [PG3302 Software design](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG3302%20Software%20design)
+- [ÅSN1104 Å starte ny virksomhet](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/ÅSN1104%20Å%20starte%20ny%20virksomhet)
+- [PG3302 Software Design](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PG3302%20Software%20Design)
 - [PGR215 Data Collection and Analysis](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR215%20Data%20Collection%20and%20Analysis)
 - [PGR216 AI and Cybersecurity Applications](https://github.com/gjermstad-edu/frontend-kristiania-exams/tree/main/PGR216%20AI%20and%20Cybersecurity%20Applications)
+
+## Navngiving av filer
+Alle filer følger samme mønster, slik at de sorteres riktig og fungerer i lenker. Følg gjerne dette om du lager en Pull Request:
+
+```
+<semester>_<emnekode>_<eksamen>[_<type>][_<detalj>].<filtype>
+```
+
+- **semester:** `H2025` (høst) eller `V2026` (vår). En konteeksamen legges under semesteret til den ordinære eksamenen den er konte for.
+- **emnekode:** koden emnet hadde da eksamenen ble holdt, f.eks. `PG5601` før faget ble `PG5602`.
+- **eksamen:** `exam` for ordinær eksamen og `resit` for konte (`resit2` for andre konte). Da kommer alltid kontefilene etter den ordinære eksamenen i lista.
+- **type** (valgfri): `result` (karakterfordeling), `guidance` (sensorveiledning), `solution` (løsningsforslag), `files` (vedlegg som zip, sql eller csv), `incl-guidance` (oppgave med sensorveiledning i samme fil) eller `answer` (besvarelse).
+- **detalj** (valgfri, bare når det trengs for å skille filer): `part2`, `bergen`/`oslo`, `school`/`portfolio`, navnet på et vedlegg, eller `nor`/`eng` når samme eksamen finnes som egne filer per språk.
+
+Bruk bare små bokstaver, `-` inni et felt og `_` mellom feltene, og ingen mellomrom eller æøå (unntaket er emnekoden ÅSN1104).
+
+```
+H2025_PG5602_exam.pdf
+H2025_PG5602_exam_result.png
+H2025_PG5602_exam_guidance.pdf
+H2025_PG5602_resit.pdf
+H2024_ETH2100_exam_part2.pdf
+H2021_DB1102_exam_solution_lotto.sql
+```
+
+Mappene heter `<emnekode> <emnenavn>`, med det norske navnet fra Kristianias emnebeskrivelse (eller det engelske om emnet ikke har et norsk navn).
